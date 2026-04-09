@@ -1,0 +1,202 @@
+xilinx rtfpga
+rt::do_reinfer_area_combined 1
+DSP Report: Generating DSP mul_mant0, operation Mode is: A*B.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: Generating DSP mul_mant0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: Generating DSP mul_mant0, operation Mode is: A*B.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: Generating DSP mul_mant0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: Generating DSP multiplier/mul_mant0, operation Mode is: A*B.
+DSP Report: operator multiplier/mul_mant0 is absorbed into DSP multiplier/mul_mant0.
+DSP Report: operator multiplier/mul_mant0 is absorbed into DSP multiplier/mul_mant0.
+DSP Report: Generating DSP multiplier/mul_mant0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator multiplier/mul_mant0 is absorbed into DSP multiplier/mul_mant0.
+DSP Report: operator multiplier/mul_mant0 is absorbed into DSP multiplier/mul_mant0.
+INFO: [Synth 8-5546] ROM "enable_mask" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "enable_mask" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-7129] Port clk in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[30] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[29] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[28] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[27] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[26] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[25] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[24] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[23] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[22] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[21] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[20] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[19] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[18] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[17] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[16] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[15] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[14] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[13] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[12] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[11] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[10] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[9] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[8] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[7] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[6] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[5] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[4] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[3] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[2] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[1] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[0] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Classifier is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Classifier is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Min_Max is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Min_Max is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Convert is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Convert is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Compare is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Compare is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2[4] in module FPU_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2[3] in module FPU_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2[2] in module FPU_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2[1] in module FPU_top is either unconnected or has no load
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/temp_smaller_reg[0]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/temp_smaller_reg[1]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/temp_smaller_reg[2]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/temp_smaller_reg[27]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/mant_larger_reg[27]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/mant_smaller_reg[27]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/mant_larger_reg[0]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/mant_larger_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/mant_larger_reg[1]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/mant_larger_reg[2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_adder_inst/\mant_larger_reg[2] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[31]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[30]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[30]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[21]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[29]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[28]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[27]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[28]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[28]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[26]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[23]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[26]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[24]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[26]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[25]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[26]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[26]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[22]'
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (m_FPU/sp_sqrt_inst/sp_adder_inst/\operand_a_reg_reg[22] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[21]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[20]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[20]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[19]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[18]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[19]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[19]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[17]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[12]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[17]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[13]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[17]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[14]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[17]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[15]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[17]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[16]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[17]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[17]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[11]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[3]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[11]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[4]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[11]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[5]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[11]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[2]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[11]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[0]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[11]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[1]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[11]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[9]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[11]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[10]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[11]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[11]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[8]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[8]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[7]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[6]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_adder_inst/operand_a_reg_reg[7]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_adder_inst/\operand_a_reg_reg[7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_adder_inst/round_up_reg)
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_fused_inst/adder/temp_smaller_reg[0]' (FDE) to 'm_FPU/sp_fused_inst/adder/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_fused_inst/adder/temp_smaller_reg[1]' (FDE) to 'm_FPU/sp_fused_inst/adder/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_fused_inst/adder/temp_smaller_reg[2]' (FDE) to 'm_FPU/sp_fused_inst/adder/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_fused_inst/adder/temp_smaller_reg[27]' (FDE) to 'm_FPU/sp_fused_inst/adder/mant_larger_reg[0]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_multiplier_inst/round_up_reg)
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_adder_inst/temp_smaller_reg[0]' (FDE) to 'm_FPU/sp_adder_inst/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_adder_inst/temp_smaller_reg[1]' (FDE) to 'm_FPU/sp_adder_inst/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_adder_inst/temp_smaller_reg[2]' (FDE) to 'm_FPU/sp_adder_inst/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_adder_inst/temp_smaller_reg[27]' (FDE) to 'm_FPU/sp_adder_inst/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_fused_inst/adder/mant_larger_reg[27]' (FDE) to 'm_FPU/sp_fused_inst/adder/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_fused_inst/adder/mant_smaller_reg[27]' (FDE) to 'm_FPU/sp_fused_inst/adder/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_fused_inst/adder/mant_larger_reg[0]' (FDE) to 'm_FPU/sp_fused_inst/adder/mant_larger_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_fused_inst/adder/mant_larger_reg[1]' (FDE) to 'm_FPU/sp_fused_inst/adder/mant_larger_reg[2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_fused_inst/\adder/mant_larger_reg[2] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[30]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[29]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[28]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[27]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[28]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[28]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[26]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[23]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[26]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[24]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[26]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[25]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[26]'
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\operand_a_reg_reg[26] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[22]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[21]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[20]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[18]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[19]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[12]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[13]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[14]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[15]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[16]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[17]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[3]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[4]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[5]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[2]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[0]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[1]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[9]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[10]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[11]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[8]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[6]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[7]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/operand_a_reg_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_adder_inst/mant_larger_reg[27]' (FDE) to 'm_FPU/sp_adder_inst/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_adder_inst/mant_smaller_reg[27]' (FDE) to 'm_FPU/sp_adder_inst/mant_larger_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_adder_inst/mant_larger_reg[0]' (FDE) to 'm_FPU/sp_adder_inst/mant_larger_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_adder_inst/mant_larger_reg[1]' (FDE) to 'm_FPU/sp_adder_inst/mant_larger_reg[2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_adder_inst/\mant_larger_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/\loop_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/\mult_time_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\operand_a_reg_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[0] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[0]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[1] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[1]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[2] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[2]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[3] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[3]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[4]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[4] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[4]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[5]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[5] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[5]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[6]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[6] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[6]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[7]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[7] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[7]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[8]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[8] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[8]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[9]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[9] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[9]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[10]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[10] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[10]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[11]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[11] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[11]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[12]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[12] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[12]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[13]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[13] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[13]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[14]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[14] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[14]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[15]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[15] )
+INFO: [Synth 8-3886] merging instance 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[15]' (FDE) to 'm_FPU/sp_sqrt_inst/sp_divider_inst/mant_a_div_reg[16]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[16] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[17] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[18] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[19] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[20] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[21] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_FPU/sp_sqrt_inst/sp_divider_inst/\mant_a_div_reg[22] )

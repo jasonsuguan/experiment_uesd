@@ -1,0 +1,69 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../AMD/2025.2/data/rsb/busdef" --include "../../../../../src/riscv32-core" \
+"../../../../../src/riscv32-core/alu_modules/ALU.v" \
+"../../../../../src/riscv32-core/alu_modules/ALU_barrel_shifter.v" \
+"../../../../../src/riscv32-core/ALU_top.v" \
+"../../../../../src/riscv32-core/BP_top.v" \
+"../../../../../src/riscv32-core/mul_div_modules/Booth4Decode.v" \
+"../../../../../src/riscv32-core/BranchUnit.v" \
+"../../../../../src/riscv32-core/BypassUnit.v" \
+"../../../../../src/riscv32-core/CSR.v" \
+"../../../../../src/riscv32-core/CSRFile.v" \
+"../../../../../src/riscv32-core/mul_div_modules/Compressor32.v" \
+"../../../../../src/riscv32-core/mul_div_modules/Compressor42.v" \
+"../../../../../src/riscv32-core/Control.v" \
+"../../../../../src/riscv32-core/mul_div_modules/DIV_Reg.v" \
+"../../../../../src/riscv32-core/DataMemory.v" \
+"../../../../../src/riscv32-core/Decode.v" \
+"../../../../../src/riscv32-core/mul_div_modules/DivideLeftShift.v" \
+"../../../../../src/riscv32-core/Exec.v" \
+"../../../../../src/riscv32-core/FPU_Top.v" \
+"../../../../../src/riscv32-core/FRegister.v" \
+"../../../../../src/riscv32-core/Fetch.v" \
+"../../../../../src/riscv32-core/ForwardUnit.v" \
+"../../../../../src/riscv32-core/ID_Reg.v" \
+"../../../../../src/riscv32-core/MUL_DIV_top.v" \
+"../../../../../src/riscv32-core/mul_div_modules/MUL_Reg.v" \
+"../../../../../src/riscv32-core/Mux2to1.v" \
+"../../../../../src/riscv32-core/PC.v" \
+"../../../../../src/riscv32-core/PipelineCPU.v" \
+"../../../../../src/riscv32-core/PipelineCtrl.v" \
+"../../../../../src/riscv32-core/PipelineRegister.v" \
+"../../../../../src/riscv32-core/mul_div_modules/QuotientSelect.v" \
+"../../../../../src/riscv32-core/Register.v" \
+"../../../../../src/riscv32-core/SIMD_ALU.v" \
+"../../../../../src/riscv32-core/fpu_modules/SP_Adder.v" \
+"../../../../../src/riscv32-core/fpu_modules/SP_Classifier.v" \
+"../../../../../src/riscv32-core/fpu_modules/SP_Compare.v" \
+"../../../../../src/riscv32-core/fpu_modules/SP_Convert.v" \
+"../../../../../src/riscv32-core/fpu_modules/SP_Decoder.v" \
+"../../../../../src/riscv32-core/fpu_modules/SP_Divider.v" \
+"../../../../../src/riscv32-core/fpu_modules/SP_Encoder.v" \
+"../../../../../src/riscv32-core/fpu_modules/SP_Fsgnj.v" \
+"../../../../../src/riscv32-core/fpu_modules/SP_Fused.v" \
+"../../../../../src/riscv32-core/fpu_modules/SP_Min_Max.v" \
+"../../../../../src/riscv32-core/fpu_modules/SP_Multiplier.v" \
+"../../../../../src/riscv32-core/fpu_modules/SP_Sqrt.v" \
+"../../../../../src/riscv32-core/mul_div_modules/SRTDivider.v" \
+"../../../../../src/riscv32-core/WB_Reg.v" \
+"../../../../../src/riscv32-core/mul_div_modules/WallaceMultiplier.v" \
+"../../../../../src/riscv32-core/Writeback.v" \
+"../../../../../src/riscv32-core/bp_modules/btb.v" \
+"../../../../../src/riscv32-core/bp_modules/gshare_bht.v" \
+"../../../../../src/riscv32-core/lsu_modules/lsu.v" \
+"../../../../../src/riscv32-core/lsu_modules/lsu_queue.v" \
+"../../../../../src/riscv32-core/mmu_modules/mmu.v" \
+"../../../../../src/riscv32-core/mmu_modules/mmu_cache_ctrl.v" \
+"../../../../../src/riscv32-core/mmu_modules/mmu_ptw.v" \
+"../../../../../src/riscv32-core/mmu_modules/mmu_tlb.v" \
+"../../../../CO-FPGA.srcs/sources_1/new/uart_tx_tb.v" \
+
+sv xil_defaultlib  --include "../../../../../../../../AMD/2025.2/data/rsb/busdef" --include "../../../../../src/riscv32-core" \
+"../../../../CO-FPGA.srcs/sources_1/new/uart_rx_tb.sv" \
+"../../../../CO-FPGA.srcs/sim_1/new/cpu_tb_top.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,2 @@
+set_property SRC_FILE_INFO {cfile:/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/constraints.xdc rfile:../../../../../constraints.xdc id:1} [current_design]
+set_property SRC_FILE_INFO {cfile:/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/soc.runs/synth_1/D:/CO-FPGA-main/project_3/project_3.srcs/constrs_1/new/constraints.xdc rfile:../../../D:/CO-FPGA-main/project_3/project_3.srcs/constrs_1/new/constraints.xdc id:2} [current_design]

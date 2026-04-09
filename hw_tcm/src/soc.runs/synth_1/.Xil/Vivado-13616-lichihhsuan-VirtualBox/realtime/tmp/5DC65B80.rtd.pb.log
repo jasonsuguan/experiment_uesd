@@ -1,0 +1,208 @@
+xilinx rtfpga
+rt::do_reinfer_area_combined 1
+WARNING: [Synth 8-7129] Port d_mem_addr_i[31] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[30] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[29] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[28] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[27] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[26] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[25] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[24] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[23] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[22] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[21] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[20] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[19] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[18] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[17] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[16] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[15] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[14] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[13] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[12] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[11] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[10] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[9] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[8] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[7] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[6] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[5] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[4] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[3] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[2] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[1] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[0] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_wr_en_i in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_rd_en_i in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[30] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[29] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[28] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[27] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[26] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[25] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[24] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[23] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[22] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[21] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[20] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port priv_i[1] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port priv_i[0] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cdma_exception_i[1] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cdma_exception_i[0] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dcache_exception_i[1] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dcache_exception_i[0] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_inst_i[19] in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_inst_i[18] in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_inst_i[17] in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_inst_i[16] in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_inst_i[15] in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_inst_i[11] in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_inst_i[10] in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_inst_i[9] in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_inst_i[8] in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port opcode_inst_i[7] in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mmu_exe_excpt_i in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_exception_i[3] in module Exec is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_exception_i[2] in module Exec is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_exception_i[1] in module Exec is either unconnected or has no load
+WARNING: [Synth 8-7129] Port csr_exception_i[0] in module Exec is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[31] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[30] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[29] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[28] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[27] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[26] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[25] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[24] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[23] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[22] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[21] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[20] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[19] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[18] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[17] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[16] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[15] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[14] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[13] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[12] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[11] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[10] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[9] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[8] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[7] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[6] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[5] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[4] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[3] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[2] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[1] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_pc_i[0] in module Fetch is either unconnected or has no load
+WARNING: [Synth 8-7129] Port EX_is_br_i in module Fetch is either unconnected or has no load
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[0]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[2]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[4]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[6]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[8]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[10]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[12]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[13]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[14]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[15]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[16]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[17]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[18]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[19]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[20]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[21]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[22]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[23]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[24]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[25]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[26]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[27]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[28]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[29]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[30]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[31]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[0]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[2]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[4]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[6]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[8]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[10]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[12]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[13]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[14]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[15]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[16]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[17]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[18]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[19]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[20]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[21]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[22]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[23]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[24]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[25]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[26]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[27]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[28]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[29]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mie_q_reg[30]' (FDCE) to 'm_CSR/m_CSRFile/csr_mie_q_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_CSR/m_CSRFile/\csr_mie_q_reg[31] )
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[3]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[5]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[9]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mip_next_q_reg[11]' (FDCE) to 'm_CSR/m_CSRFile/csr_mip_next_q_reg[1]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[30]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[31]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[27]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[28]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[29]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[24]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[25]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[26]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[21]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[22]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[23]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[18]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[19]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[20]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[15]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[16]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[17]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[12]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[13]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[14]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[9]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[10]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[11]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[6]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[7]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[8]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[3]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[4]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[5]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[0]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[1]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_ID/m_ID_Reg/reg_bp_pred_target/data_o_reg[2]' (FDCE) to 'm_ID/m_ID_Reg/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_ID/\m_ID_Reg/reg_bp_pred_taken/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_CSR/m_CSRFile/\csr_mip_next_q_reg[1] )
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/irq_priv_q_reg[0]' (FDPE) to 'm_CSR/m_CSRFile/irq_priv_q_reg[1]'
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (m_CSR/m_CSRFile/\irq_priv_q_reg[1] )
+INFO: [Synth 8-3886] merging instance 'm_CSR/m_CSRFile/csr_mtvec_q_reg[0]' (FDCE) to 'm_CSR/m_CSRFile/csr_mtvec_q_reg[1]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_CSR/m_CSRFile/\csr_mtvec_q_reg[1] )
+INFO: [Synth 8-3886] merging instance 'm_EX/reg_bp_pred_target/data_o_reg[0]' (FDCE) to 'm_EX/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_EX/reg_bp_pred_target/data_o_reg[1]' (FDCE) to 'm_EX/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_EX/reg_bp_pred_target/data_o_reg[2]' (FDCE) to 'm_EX/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_EX/reg_bp_pred_target/data_o_reg[3]' (FDCE) to 'm_EX/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_EX/reg_bp_pred_target/data_o_reg[4]' (FDCE) to 'm_EX/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_EX/reg_bp_pred_target/data_o_reg[5]' (FDCE) to 'm_EX/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_EX/reg_bp_pred_target/data_o_reg[6]' (FDCE) to 'm_EX/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_EX/reg_bp_pred_target/data_o_reg[7]' (FDCE) to 'm_EX/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_EX/reg_bp_pred_target/data_o_reg[8]' (FDCE) to 'm_EX/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_EX/reg_bp_pred_target/data_o_reg[9]' (FDCE) to 'm_EX/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_EX/reg_bp_pred_target/data_o_reg[10]' (FDCE) to 'm_EX/reg_bp_pred_taken/data_o_reg[0]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_EX/\reg_bp_pred_taken/data_o_reg[0] )

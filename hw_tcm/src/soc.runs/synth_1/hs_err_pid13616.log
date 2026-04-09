@@ -1,0 +1,28 @@
+#
+# An unexpected error has occurred (6) Aborted
+#
+Stack:
+/lib/x86_64-linux-gnu/libc.so.6(+0x42520) [0x79a77d042520]
+/lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x12c) [0x79a77d0969fc]
+/lib/x86_64-linux-gnu/libc.so.6(raise+0x16) [0x79a77d042476]
+/lib/x86_64-linux-gnu/libc.so.6(abort+0xd3) [0x79a77d0287f3]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/Ubuntu/22/libstdc++.so.6(+0xa2bbe) [0x79a77d8a2bbe]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/Ubuntu/22/libstdc++.so.6(+0xae24c) [0x79a77d8ae24c]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/Ubuntu/22/libstdc++.so.6(+0xae2b7) [0x79a77d8ae2b7]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/libxv_common.so(hdi::tcltasks::detail::collection_wrapper_base::~collection_wrapper_base()+0x27f) [0x79a7887ff6f5]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/libxv_common.so(+0x5167f5) [0x79a7887167f5]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/libxv_common.so(hdi::tcltasks::detail::collection_wrapper_base::decr_ref() const+0x27) [0x79a7887fc7db]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/libxv_tcltasks.so(+0x1109b28) [0x79a776d09b28]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/libxv_tcltasks.so(+0x11040e2) [0x79a776d040e2]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/libxv_tcltasks.so(+0x1104131) [0x79a776d04131]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/libboost_program_options.so.1.72.0(boost::program_options::option_description::~option_description()+0xd1) [0x79a787dccbe1]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/libboost_program_options.so.1.72.0(boost::program_options::option_description::~option_description()+0x11) [0x79a787dccc31]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/libxv_common.so(boost::detail::sp_counted_impl_p<boost::program_options::option_description>::dispose()+0x13) [0x79a788af3d3b]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/libxv_common.so(+0x42fc24) [0x79a78862fc24]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/libxv_common.so(hdi::tcltasks::options_description::~options_description()+0xe1) [0x79a788ba9bb3]
+/lib/x86_64-linux-gnu/libc.so.6(+0x45495) [0x79a77d045495]
+/lib/x86_64-linux-gnu/libc.so.6(on_exit+0) [0x79a77d045610]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/libxv_synth.so(HARTSJobManager::thisThreadWaitForChildError()+0x140) [0x79a76b286ac0]
+/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/Ubuntu/22/libstdc++.so.6(+0xdc2b3) [0x79a77d8dc2b3]
+/lib/x86_64-linux-gnu/libc.so.6(+0x94ac3) [0x79a77d094ac3]
+/lib/x86_64-linux-gnu/libc.so.6(+0x1268d0) [0x79a77d1268d0]

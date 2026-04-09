@@ -1,0 +1,1418 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Apr  7 19:07:03 2026
+# Process ID         : 4409
+# Current directory  : /home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/soc/soc.runs/synth_1
+# Command line       : vivado -log Computer.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Computer.tcl
+# Log file           : /home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/soc/soc.runs/synth_1/Computer.vds
+# Journal file       : /home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/soc/soc.runs/synth_1/vivado.jou
+# Running On         : lichihhsuan-VirtualBox
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12700H
+# CPU Frequency      : 2688.010 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 2
+# Host memory        : 11380 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 19970 MB
+# Available Virtual  : 17901 MB
+#-----------------------------------------------------------
+source Computer.tcl -notrace
+Command: synth_design -top Computer -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 4425
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 2198.785 ; gain = 482.188 ; free physical = 4851 ; free virtual = 15758
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'csr_exception_r', assumed default net type 'wire' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:50]
+INFO: [Synth 8-11241] undeclared symbol 'csr_wr_valid_r', assumed default net type 'wire' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:57]
+INFO: [Synth 8-11241] undeclared symbol 'csr_wr_data_r', assumed default net type 'wire' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:59]
+WARNING: [Synth 8-8895] 'csr_wr_valid_r' is already implicitly declared on line 57 [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:77]
+WARNING: [Synth 8-8895] 'csr_wr_data_r' is already implicitly declared on line 59 [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:79]
+WARNING: [Synth 8-8895] 'csr_exception_r' is already implicitly declared on line 50 [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:80]
+WARNING: [Synth 8-11065] parameter 'SIZE' becomes localparam in 'DataMemory' with formal parameter declaration list [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:26]
+WARNING: [Synth 8-6901] identifier 'opcode' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:76]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:82]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:82]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:85]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:89]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:89]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:89]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:93]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:93]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:93]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:93]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:93]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:97]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:97]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:97]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:97]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:97]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:102]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:51]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:51]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:56]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:56]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:60]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:60]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:65]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:65]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:70]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:70]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:75]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:75]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:80]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:80]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:85]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:85]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:90]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:90]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:94]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:94]
+INFO: [Synth 8-11241] undeclared symbol 'sub', assumed default net type 'wire' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/QuotientSelect.v:56]
+WARNING: [Synth 8-8895] 'sub' is already implicitly declared on line 56 [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/QuotientSelect.v:61]
+WARNING: [Synth 8-6901] identifier 'r_pos_q_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:49]
+WARNING: [Synth 8-6901] identifier 'r_neg_q_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:49]
+WARNING: [Synth 8-6901] identifier 'r_r_1_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:50]
+WARNING: [Synth 8-6901] identifier 'r_r_2_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:50]
+WARNING: [Synth 8-6901] identifier 'r_pos_q_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:56]
+WARNING: [Synth 8-6901] identifier 'r_neg_q_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:56]
+WARNING: [Synth 8-6901] identifier 'r_r_1_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:57]
+WARNING: [Synth 8-6901] identifier 'r_r_2_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:57]
+WARNING: [Synth 8-6901] identifier 'r_shift_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:57]
+WARNING: [Synth 8-6901] identifier 'r_d_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:58]
+WARNING: [Synth 8-6901] identifier 'r_r_sign_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:60]
+WARNING: [Synth 8-6901] identifier 'r_d_sign_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:60]
+WARNING: [Synth 8-6901] identifier 'r_unsign_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:60]
+WARNING: [Synth 8-6901] identifier 'r_r_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:61]
+WARNING: [Synth 8-6901] identifier 'r_r_sign_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:61]
+WARNING: [Synth 8-6901] identifier 'r_unsign_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:61]
+WARNING: [Synth 8-6901] identifier 'r_rem_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:63]
+WARNING: [Synth 8-6901] identifier 'r_start_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:64]
+INFO: [Synth 8-6157] synthesizing module 'Computer' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Computer.v:5]
+INFO: [Synth 8-6157] synthesizing module 'DataMemory' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:1]
+	Parameter I_MEM_DEPTH bound to: 15 - type: integer 
+	Parameter D_MEM_DEPTH bound to: 17 - type: integer 
+	Parameter D_INIT_FILE bound to: dmem.hex - type: string 
+	Parameter I_INIT_FILE bound to: imem.hex - type: string 
+INFO: [Synth 8-3876] $readmem data file 'imem.hex' is read successfully [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:32]
+INFO: [Synth 8-6157] synthesizing module 'sdp_bram' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:68]
+	Parameter ADDR_BITS bound to: 17 - type: integer 
+	Parameter INIT_FILE bound to: dmem.hex - type: string 
+INFO: [Synth 8-3876] $readmem data file 'dmem.hex' is read successfully [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:95]
+INFO: [Synth 8-6155] done synthesizing module 'sdp_bram' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:68]
+WARNING: [Synth 8-689] width (30) of port connection 'addr_a' does not match port width (17) of module 'sdp_bram' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:56]
+WARNING: [Synth 8-689] width (30) of port connection 'addr_b' does not match port width (17) of module 'sdp_bram' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:60]
+INFO: [Synth 8-6155] done synthesizing module 'DataMemory' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:1]
+INFO: [Synth 8-6157] synthesizing module 'timer64' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/timer64.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'timer64' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/timer64.v:23]
+INFO: [Synth 8-6157] synthesizing module 'uart_tx' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/uart_tx.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'uart_tx' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/uart_tx.v:10]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/uart_rx.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/uart_rx.v:10]
+INFO: [Synth 8-6157] synthesizing module 'PipelineCPU' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineCPU.v:2]
+INFO: [Synth 8-6157] synthesizing module 'PipelineCtrl' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineCtrl.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'PipelineCtrl' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineCtrl.v:3]
+INFO: [Synth 8-6157] synthesizing module 'Fetch' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Fetch.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PC' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PC.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'PC' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PC.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Fetch' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Fetch.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Decode' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ID_Reg' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ID_Reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized0' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized0' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ID_Reg' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ID_Reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Control' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Control.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'Control' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Control.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'Decode' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Register' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Register.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Register' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Register.v:1]
+INFO: [Synth 8-6157] synthesizing module 'FRegister' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FRegister.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'FRegister' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Exec' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Exec.v:2]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized1' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized1' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized2' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized2' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized3' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized3' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized4' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized4' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized5' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized5' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ForwardUnit' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ForwardUnit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ForwardUnit' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ForwardUnit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Mux2to1' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Mux2to1.v:1]
+	Parameter size bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Mux2to1' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Mux2to1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ALU_top' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU_top.v:3]
+INFO: [Synth 8-6157] synthesizing module 'ALU' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU.v:4]
+INFO: [Synth 8-6157] synthesizing module 'ALU_barrel_shifter' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU_barrel_shifter.v:4]
+INFO: [Synth 8-226] default block is never used [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU_barrel_shifter.v:44]
+INFO: [Synth 8-6155] done synthesizing module 'ALU_barrel_shifter' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU_barrel_shifter.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'ALU' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'ALU_top' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU_top.v:3]
+INFO: [Synth 8-6157] synthesizing module 'BypassUnit' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/BypassUnit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'BypassUnit' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/BypassUnit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'BranchUnit' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/BranchUnit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'BranchUnit' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/BranchUnit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Exec' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Exec.v:2]
+INFO: [Synth 8-6157] synthesizing module 'MUL_DIV_top' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/MUL_DIV_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'WallaceMultiplier' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/WallaceMultiplier.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Booth4Decode' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Booth4Decode.v:1]
+INFO: [Synth 8-226] default block is never used [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Booth4Decode.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'Booth4Decode' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Booth4Decode.v:1]
+WARNING: [Synth 8-693] zero replication count - replication ignored [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/WallaceMultiplier.v:80]
+INFO: [Synth 8-6157] synthesizing module 'Compressor42' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Compressor42.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Compressor42' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Compressor42.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Compressor32' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Compressor32.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Compressor32' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Compressor32.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MUL_Reg' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/MUL_Reg.v:1]
+	Parameter SIZE bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized6' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 64 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized6' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'MUL_Reg' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/MUL_Reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MUL_Reg__parameterized0' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/MUL_Reg.v:1]
+	Parameter SIZE bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'MUL_Reg__parameterized0' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/MUL_Reg.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'WallaceMultiplier' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/WallaceMultiplier.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SRTDivider' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:1]
+INFO: [Synth 8-6157] synthesizing module 'QuotientSelect' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/QuotientSelect.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Compressor32__parameterized0' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Compressor32.v:1]
+	Parameter WIDTH bound to: 66 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Compressor32__parameterized0' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Compressor32.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'QuotientSelect' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/QuotientSelect.v:1]
+INFO: [Synth 8-6157] synthesizing module 'DIV_Reg' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DIV_Reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized7' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 34 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized7' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized8' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 66 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized8' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'DIV_Reg' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DIV_Reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'DivideLeftShift' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DivideLeftShift.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'DivideLeftShift' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DivideLeftShift.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SRTDivider' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'MUL_DIV_top' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/MUL_DIV_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'FPU_top' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Adder' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Decoder' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Decoder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Decoder' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Decoder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Encoder' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Encoder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Encoder' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Encoder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Adder' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Compare' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Compare.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Compare' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Compare.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Convert' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Convert.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Convert' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Convert.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Multiplier' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Multiplier' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Divider' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Divider' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Sqrt' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:1]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:85]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Sqrt' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Min_Max' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Min_Max.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Min_Max' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Min_Max.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Fused' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Fused.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Fused' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Fused.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Classifier' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Classifier.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Classifier' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Classifier.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Fsgnj' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Fsgnj.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Fsgnj' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Fsgnj.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'FPU_top' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'lsu' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu.v:7]
+	Parameter DEPTH bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'lsu_queue' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu_queue.v:5]
+	Parameter DATASIZE bound to: 78 - type: integer 
+	Parameter LENGTH bound to: 32 - type: integer 
+	Parameter DEPTH bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'lsu_queue' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu_queue.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'lsu' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu.v:7]
+INFO: [Synth 8-6157] synthesizing module 'mmu' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu.v:7]
+	Parameter MMU_SUPPORT bound to: 1 - type: integer 
+	Parameter ADDR_ERROR_DETECT bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mmu_cache_ctrl' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_cache_ctrl.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mmu_cache_ctrl' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_cache_ctrl.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mmu_tlb' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_tlb.v:5]
+	Parameter PPN_SIZE bound to: 20 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mmu_tlb' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_tlb.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mmu_ptw' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_ptw.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'mmu_ptw' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_ptw.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'mmu' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu.v:7]
+INFO: [Synth 8-6157] synthesizing module 'CSR' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:3]
+INFO: [Synth 8-6157] synthesizing module 'CSRFile' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSRFile.v:44]
+INFO: [Synth 8-6155] done synthesizing module 'CSRFile' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSRFile.v:44]
+INFO: [Synth 8-6155] done synthesizing module 'CSR' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:3]
+INFO: [Synth 8-6157] synthesizing module 'Writeback' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Writeback.v:2]
+INFO: [Synth 8-6157] synthesizing module 'WB_Reg' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/WB_Reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized9' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 6 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized9' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'WB_Reg' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/WB_Reg.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Writeback' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Writeback.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'PipelineCPU' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineCPU.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'Computer' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Computer.v:5]
+WARNING: [Synth 8-7137] Register flag_invalid_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:66]
+WARNING: [Synth 8-7137] Register flag_overflow_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:67]
+WARNING: [Synth 8-7137] Register flag_underflow_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:68]
+WARNING: [Synth 8-7137] Register flag_inexact_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:69]
+WARNING: [Synth 8-7137] Register operand_a_reg_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:36]
+WARNING: [Synth 8-7137] Register operand_b_reg_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:37]
+WARNING: [Synth 8-7137] Register final_sign_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:38]
+WARNING: [Synth 8-7137] Register final_exp_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:38]
+WARNING: [Synth 8-7137] Register final_mant_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:38]
+WARNING: [Synth 8-7137] Register exp_diff_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:110]
+WARNING: [Synth 8-7137] Register mant_larger_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:111]
+WARNING: [Synth 8-7137] Register temp_smaller_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:112]
+WARNING: [Synth 8-7137] Register mant_smaller_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:113]
+WARNING: [Synth 8-7137] Register s_bit_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:126]
+WARNING: [Synth 8-7137] Register mant_sum_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:128]
+WARNING: [Synth 8-7137] Register lsb_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:143]
+WARNING: [Synth 8-7137] Register g_bit_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:144]
+WARNING: [Synth 8-7137] Register r_bit_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:145]
+WARNING: [Synth 8-7137] Register round_up_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:154]
+WARNING: [Synth 8-7137] Register flag_invalid_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:63]
+WARNING: [Synth 8-7137] Register flag_overflow_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:64]
+WARNING: [Synth 8-7137] Register flag_underflow_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:65]
+WARNING: [Synth 8-7137] Register flag_inexact_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:66]
+WARNING: [Synth 8-7137] Register operand_a_reg_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:35]
+WARNING: [Synth 8-7137] Register operand_b_reg_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:36]
+WARNING: [Synth 8-7137] Register final_sign_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:37]
+WARNING: [Synth 8-7137] Register final_exp_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:37]
+WARNING: [Synth 8-7137] Register final_mant_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:37]
+WARNING: [Synth 8-7137] Register exp_diff_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:92]
+WARNING: [Synth 8-7137] Register mant_a_mul_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:93]
+WARNING: [Synth 8-7137] Register mant_b_mul_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:94]
+WARNING: [Synth 8-7137] Register mul_mant_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:118]
+WARNING: [Synth 8-7137] Register denorm_1st_neg_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:119]
+WARNING: [Synth 8-7137] Register lsb_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:142]
+WARNING: [Synth 8-7137] Register g_bit_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:143]
+WARNING: [Synth 8-7137] Register r_bit_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:144]
+WARNING: [Synth 8-7137] Register s_bit_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:145]
+WARNING: [Synth 8-7137] Register round_up_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:160]
+WARNING: [Synth 8-7137] Register flag_invalid_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:73]
+WARNING: [Synth 8-7137] Register flag_divbyzero_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:74]
+WARNING: [Synth 8-7137] Register flag_overflow_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:75]
+WARNING: [Synth 8-7137] Register flag_underflow_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:76]
+WARNING: [Synth 8-7137] Register flag_inexact_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:77]
+WARNING: [Synth 8-7137] Register operand_a_reg_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:36]
+WARNING: [Synth 8-7137] Register operand_b_reg_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:37]
+WARNING: [Synth 8-7137] Register final_exp_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:38]
+WARNING: [Synth 8-7137] Register final_mant_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:38]
+WARNING: [Synth 8-7137] Register exp_diff_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:105]
+WARNING: [Synth 8-7137] Register mant_a_div_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:106]
+WARNING: [Synth 8-7137] Register mant_b_div_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:107]
+WARNING: [Synth 8-7137] Register dividend_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:123]
+WARNING: [Synth 8-7137] Register divisor_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:124]
+WARNING: [Synth 8-7137] Register count_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:125]
+WARNING: [Synth 8-7137] Register quotient_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:133]
+WARNING: [Synth 8-7137] Register lsb_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:156]
+WARNING: [Synth 8-7137] Register g_bit_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:157]
+WARNING: [Synth 8-7137] Register r_bit_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:158]
+WARNING: [Synth 8-7137] Register s_bit_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:159]
+WARNING: [Synth 8-7137] Register round_up_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:167]
+WARNING: [Synth 8-7137] Register flag_invalid_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:58]
+WARNING: [Synth 8-7137] Register flag_inexact_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:59]
+WARNING: [Synth 8-7137] Register operand_a_reg_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:20]
+WARNING: [Synth 8-7137] Register y_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:63]
+WARNING: [Synth 8-7137] Register result_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:69]
+WARNING: [Synth 8-7137] Register mult_a_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:48]
+WARNING: [Synth 8-7137] Register mult_b_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:48]
+WARNING: [Synth 8-7137] Register mult_start_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:48]
+WARNING: [Synth 8-7137] Register mult_time_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:77]
+WARNING: [Synth 8-7137] Register loop_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:78]
+WARNING: [Synth 8-7137] Register x2_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:87]
+WARNING: [Synth 8-7137] Register sub_b_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:47]
+WARNING: [Synth 8-7137] Register sub_start_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:47]
+WARNING: [Synth 8-7137] Register div_b_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:49]
+WARNING: [Synth 8-7137] Register div_start_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:49]
+WARNING: [Synth 8-6014] Unused sequential element pop_pre_reg was removed.  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu.v:345]
+WARNING: [Synth 8-6014] Unused sequential element resp_valid_pre_reg was removed.  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu.v:399]
+WARNING: [Synth 8-7137] Register u_data_reg in module lsu has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu.v:199]
+WARNING: [Synth 8-7137] Register u_addr_reg in module lsu has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu.v:200]
+WARNING: [Synth 8-6014] Unused sequential element i_valid_r_reg was removed.  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_cache_ctrl.v:54]
+WARNING: [Synth 8-6014] Unused sequential element csr_medelegh_q_reg was removed.  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSRFile.v:480]
+WARNING: [Synth 8-7129] Port d_mem_addr_i[31] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[30] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[29] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[28] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[27] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[26] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[25] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[24] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[23] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[22] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[21] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[20] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[19] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[18] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[17] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[16] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[15] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[14] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[13] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[12] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[11] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[10] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[9] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[8] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[7] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[6] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[5] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[4] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[3] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[2] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[1] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[0] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_wr_en_i in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_rd_en_i in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[30] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[29] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[28] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[27] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[26] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[25] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[24] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[23] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[22] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[21] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[20] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port priv_i[1] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port priv_i[0] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cdma_exception_i[1] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cdma_exception_i[0] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dcache_exception_i[1] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dcache_exception_i[0] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mmu_exe_excpt_i in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[30] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[29] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[28] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[27] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[26] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[25] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[24] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[23] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[22] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[21] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[20] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[19] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[18] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[17] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[16] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[15] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[14] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[13] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[12] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[11] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[10] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[9] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[8] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[7] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[6] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[5] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[4] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[3] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[2] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[1] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[0] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Classifier is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Classifier is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mantissa_in[23] in module SP_Encoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Min_Max is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Min_Max is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Convert is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Convert is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Compare is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Compare is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2[4] in module FPU_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2[3] in module FPU_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2[2] in module FPU_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2[1] in module FPU_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pos_q[31] in module QuotientSelect is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pos_q[30] in module QuotientSelect is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:12 . Memory (MB): peak = 2459.035 ; gain = 742.438 ; free physical = 4640 ; free virtual = 15555
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:12 . Memory (MB): peak = 2459.035 ; gain = 742.438 ; free physical = 4647 ; free virtual = 15562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:12 . Memory (MB): peak = 2459.035 ; gain = 742.438 ; free physical = 4647 ; free virtual = 15562
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.16 ; elapsed = 00:00:00 . Memory (MB): peak = 2459.035 ; gain = 0.000 ; free physical = 4645 ; free virtual = 15561
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0_ooc.xdc]
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0_ooc.xdc]
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc]
+WARNING: [Vivado 12-584] No ports matched 'clk_in1'. [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc:53]
+CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports clk_in1]'. [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc:53]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-180] No cells matched '*adv*'. [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc:57]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc:57]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Computer_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Computer_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/dont_touch.xdc]
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/dont_touch.xdc]
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/constraints.xdc]
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/constraints.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Computer_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Computer_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Computer_propImpl.xdc]
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Computer_propImpl.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Computer_propImpl.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Computer_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Computer_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0_board.xdc]
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0_board.xdc]
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineCPU_ooc.xdc]
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineCPU_ooc.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2561.500 ; gain = 0.000 ; free physical = 4618 ; free virtual = 15550
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2561.535 ; gain = 0.000 ; free physical = 4618 ; free virtual = 15550
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:22 . Memory (MB): peak = 2561.535 ; gain = 844.938 ; free physical = 4615 ; free virtual = 15548
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:22 . Memory (MB): peak = 2569.504 ; gain = 852.906 ; free physical = 4615 ; free virtual = 15548
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:22 . Memory (MB): peak = 2569.504 ; gain = 852.906 ; free physical = 4615 ; free virtual = 15548
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_r_reg' in module 'uart_tx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_r_reg' in module 'uart_rx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'SP_Adder'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'SP_Multiplier'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'SP_Divider'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'SP_Sqrt'
+INFO: [Synth 8-802] inferred FSM for state register 'fsm_state_reg' in module 'mmu_ptw'
+WARNING: [Synth 8-6841] Block RAM (mem_reg) originally specified as a Byte Wide Write Enable RAM cannot take advantage of ByteWide feature and is implemented with single write enable per RAM due to following reason.
+(address width (17) is more than optimal threshold of 12. Implementing using BWWE will require more logic and timing would be suboptimal. Please use attribute ram_decomp = power if BWWE is desired.)
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE |                              100 |                               10
+               S_TX_SEND |                              010 |                               01
+               S_END_BIT |                              001 |                               00
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_r_reg' using encoding 'one-hot' in module 'uart_tx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE |                            00001 |                              101
+             S_START_BIT |                            00010 |                              001
+              S_READ_BIT |                            00100 |                              010
+               S_END_BIT |                            01000 |                              011
+              S_CLEAN_UP |                            10000 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_r_reg' using encoding 'one-hot' in module 'uart_rx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 WAITING |                              000 |                             0000
+             SPECIAL_VAL |                              001 |                             0001
+            NORMAL_CAL_0 |                              010 |                             0010
+            NORMAL_CAL_1 |                              011 |                             0011
+            NORMAL_CAL_2 |                              100 |                             0100
+              ROUNDING_0 |                              101 |                             0101
+              ROUNDING_1 |                              110 |                             0110
+                   READY |                              111 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'SP_Adder'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 WAITING |                              000 |                             0000
+             SPECIAL_VAL |                              001 |                             0001
+               NORMALIZE |                              010 |                             0010
+            NORMAL_CAL_0 |                              011 |                             0011
+            NORMAL_CAL_1 |                              100 |                             0100
+              ROUNDING_0 |                              101 |                             0101
+              ROUNDING_1 |                              110 |                             0110
+                   READY |                              111 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'SP_Multiplier'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 WAITING |                             0000 |                             0000
+             SPECIAL_VAL |                             0001 |                             0001
+               NORMALIZE |                             0010 |                             0010
+              MANT_DIV_0 |                             0011 |                             0011
+              MANT_DIV_1 |                             0100 |                             0100
+            NORMAL_CAL_0 |                             0101 |                             0101
+              ROUNDING_0 |                             0110 |                             0111
+              ROUNDING_1 |                             0111 |                             1000
+             FINAL_CHECK |                             1000 |                             1001
+                   READY |                             1001 |                             1010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'SP_Divider'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 WAITING |                              000 |                             0000
+             SPECIAL_VAL |                              001 |                             0001
+                MULTIPLY |                              010 |                             0100
+                     SUB |                              011 |                             0011
+                     DIV |                              100 |                             0101
+                   READY |                              101 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'SP_Sqrt'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE1 |                             0001 |                               00
+                  iSTATE |                             0010 |                               01
+*
+                 iSTATE2 |                             0100 |                               11
+                 iSTATE0 |                             1000 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'fsm_state_reg' using encoding 'one-hot' in module 'mmu_ptw'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:28 . Memory (MB): peak = 2569.504 ; gain = 852.906 ; free physical = 4576 ; free virtual = 15514
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   66 Bit       Adders := 1     
+	   2 Input   64 Bit       Adders := 3     
+	   3 Input   51 Bit       Adders := 2     
+	   2 Input   34 Bit       Adders := 1     
+	   3 Input   32 Bit       Adders := 7     
+	   2 Input   32 Bit       Adders := 28    
+	   2 Input   29 Bit       Adders := 4     
+	   3 Input   28 Bit       Adders := 3     
+	   2 Input   28 Bit       Adders := 3     
+	   2 Input   24 Bit       Adders := 3     
+	   2 Input    9 Bit       Adders := 6     
+	   2 Input    8 Bit       Adders := 27    
+	   3 Input    8 Bit       Adders := 6     
+	  32 Input    8 Bit       Adders := 1     
+	   3 Input    7 Bit       Adders := 16    
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 32    
+	  31 Input    5 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 3     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 2     
++---XORs : 
+	   3 Input     66 Bit         XORs := 16    
+	   4 Input     64 Bit         XORs := 7     
+	   2 Input     64 Bit         XORs := 7     
+	   3 Input     64 Bit         XORs := 1     
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 11    
++---Registers : 
+	               78 Bit    Registers := 32    
+	               66 Bit    Registers := 36    
+	               64 Bit    Registers := 10    
+	               51 Bit    Registers := 4     
+	               48 Bit    Registers := 3     
+	               34 Bit    Registers := 36    
+	               32 Bit    Registers := 278   
+	               29 Bit    Registers := 2     
+	               28 Bit    Registers := 12    
+	               24 Bit    Registers := 18    
+	               20 Bit    Registers := 2     
+	               12 Bit    Registers := 1     
+	                9 Bit    Registers := 1     
+	                8 Bit    Registers := 13    
+	                7 Bit    Registers := 1     
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 25    
+	                4 Bit    Registers := 5     
+	                3 Bit    Registers := 7     
+	                2 Bit    Registers := 5     
+	                1 Bit    Registers := 238   
++---RAMs : 
+	            4096K Bit	(131072 X 32 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   78 Bit        Muxes := 2     
+	   2 Input   66 Bit        Muxes := 37    
+	   2 Input   64 Bit        Muxes := 46    
+	   2 Input   63 Bit        Muxes := 2     
+	   2 Input   62 Bit        Muxes := 1     
+	   2 Input   61 Bit        Muxes := 1     
+	   2 Input   60 Bit        Muxes := 1     
+	   2 Input   59 Bit        Muxes := 1     
+	   2 Input   58 Bit        Muxes := 1     
+	   2 Input   57 Bit        Muxes := 1     
+	   2 Input   56 Bit        Muxes := 1     
+	   2 Input   55 Bit        Muxes := 1     
+	   2 Input   54 Bit        Muxes := 1     
+	   2 Input   53 Bit        Muxes := 1     
+	   2 Input   52 Bit        Muxes := 1     
+	   2 Input   51 Bit        Muxes := 1     
+	  10 Input   51 Bit        Muxes := 4     
+	   2 Input   50 Bit        Muxes := 1     
+	   2 Input   49 Bit        Muxes := 1     
+	   2 Input   48 Bit        Muxes := 10    
+	   8 Input   48 Bit        Muxes := 6     
+	   2 Input   47 Bit        Muxes := 1     
+	   2 Input   46 Bit        Muxes := 1     
+	   2 Input   45 Bit        Muxes := 1     
+	   2 Input   44 Bit        Muxes := 1     
+	   2 Input   43 Bit        Muxes := 1     
+	   2 Input   42 Bit        Muxes := 1     
+	   2 Input   41 Bit        Muxes := 1     
+	   2 Input   40 Bit        Muxes := 1     
+	   2 Input   39 Bit        Muxes := 1     
+	   2 Input   38 Bit        Muxes := 1     
+	   2 Input   37 Bit        Muxes := 1     
+	   2 Input   36 Bit        Muxes := 1     
+	   2 Input   35 Bit        Muxes := 1     
+	   2 Input   34 Bit        Muxes := 68    
+	   2 Input   33 Bit        Muxes := 2     
+	   5 Input   32 Bit        Muxes := 33    
+	   2 Input   32 Bit        Muxes := 221   
+	   4 Input   32 Bit        Muxes := 10    
+	   3 Input   32 Bit        Muxes := 3     
+	   8 Input   32 Bit        Muxes := 6     
+	  10 Input   32 Bit        Muxes := 2     
+	   6 Input   32 Bit        Muxes := 6     
+	   2 Input   29 Bit        Muxes := 2     
+	  10 Input   29 Bit        Muxes := 2     
+	   2 Input   28 Bit        Muxes := 15    
+	   8 Input   28 Bit        Muxes := 3     
+	   2 Input   24 Bit        Muxes := 42    
+	   8 Input   24 Bit        Muxes := 12    
+	   3 Input   24 Bit        Muxes := 3     
+	  10 Input   24 Bit        Muxes := 6     
+	   2 Input   20 Bit        Muxes := 6     
+	   2 Input   13 Bit        Muxes := 2     
+	   2 Input   12 Bit        Muxes := 2     
+	   2 Input   10 Bit        Muxes := 2     
+	   2 Input    9 Bit        Muxes := 1     
+	   5 Input    8 Bit        Muxes := 3     
+	   2 Input    8 Bit        Muxes := 40    
+	   8 Input    8 Bit        Muxes := 9     
+	   4 Input    8 Bit        Muxes := 1     
+	  10 Input    8 Bit        Muxes := 2     
+	   2 Input    6 Bit        Muxes := 6     
+	   2 Input    5 Bit        Muxes := 36    
+	  10 Input    5 Bit        Muxes := 2     
+	   5 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 11    
+	   8 Input    4 Bit        Muxes := 1     
+	  17 Input    4 Bit        Muxes := 2     
+	   6 Input    4 Bit        Muxes := 3     
+	   4 Input    3 Bit        Muxes := 16    
+	   2 Input    3 Bit        Muxes := 12    
+	  12 Input    3 Bit        Muxes := 1     
+	   6 Input    3 Bit        Muxes := 1     
+	  14 Input    3 Bit        Muxes := 3     
+	  15 Input    3 Bit        Muxes := 3     
+	  16 Input    3 Bit        Muxes := 1     
+	   3 Input    3 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 63    
+	   3 Input    2 Bit        Muxes := 3     
+	   2 Input    1 Bit        Muxes := 520   
+	  12 Input    1 Bit        Muxes := 1     
+	   3 Input    1 Bit        Muxes := 2     
+	   5 Input    1 Bit        Muxes := 10    
+	   8 Input    1 Bit        Muxes := 126   
+	   4 Input    1 Bit        Muxes := 2     
+	   6 Input    1 Bit        Muxes := 35    
+	  10 Input    1 Bit        Muxes := 48    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_0_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_0_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[0].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[0].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[1].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[1].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[2].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[2].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[3].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[3].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[4].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[4].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[5].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[5].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[6].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[6].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[7].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[7].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[8].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[8].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[9].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[9].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[10].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[10].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[11].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[11].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[12].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[12].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[13].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[13].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[14].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[14].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[15].m_DIV_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[15].m_DIV_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_17_Reg/reg_r/data_o_reg[31]' (FDC) to 'm_SRTDivider/m_DIV_17_Reg/reg_r_sign/data_o_reg[0]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[4] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[5] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[6] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[7] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[8] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[9] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[10] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[11] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[12] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[13] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[14] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[15] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[16] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[17] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[18] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[19] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[20] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[21] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[22] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[23] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[24] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[25] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[26] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[27] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[28] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[29] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[30] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[32] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[33] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[34] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[35] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[36] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[37] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[38] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[39] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[40] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[41] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[42] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[43] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[44] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[45] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[46] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[47] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[48] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[49] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[50] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[51] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[52] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[53] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[54] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[55] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[56] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[57] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_d/data_o_reg[33] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_d/data_o_reg[32] )
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_0_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_0_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[0].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[0].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[1].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[1].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[2].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[2].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[3].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[3].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[4].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[4].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[5].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[5].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[6].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[6].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[7].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[7].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[8].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[8].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[9].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[9].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[10].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[10].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[11].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[11].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[12].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[12].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[13].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[13].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3886] merging instance 'm_SRTDivider/m_DIV_Processing_Regs[14].m_DIV_Reg/reg_neg_d/data_o_reg[32]' (FDC) to 'm_SRTDivider/m_DIV_Processing_Regs[14].m_DIV_Reg/reg_neg_d/data_o_reg[33]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_1/data_o_reg[65] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[65] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[58] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[59] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[60] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[61] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[62] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[63] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_1/data_o_reg[64] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_0_Reg/reg_r_2/data_o_reg[64] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[0].m_DIV_Reg/reg_r_2/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[0].m_DIV_Reg/reg_r_1/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[0].m_DIV_Reg/reg_r_2/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[0].m_DIV_Reg/reg_r_1/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[0].m_DIV_Reg/reg_r_2/data_o_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[1].m_DIV_Reg/reg_r_2/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[1].m_DIV_Reg/reg_r_1/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[1].m_DIV_Reg/reg_r_2/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[1].m_DIV_Reg/reg_r_1/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[1].m_DIV_Reg/reg_r_2/data_o_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[2].m_DIV_Reg/reg_r_2/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[2].m_DIV_Reg/reg_r_1/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[2].m_DIV_Reg/reg_r_2/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[2].m_DIV_Reg/reg_r_1/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[2].m_DIV_Reg/reg_r_2/data_o_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[3].m_DIV_Reg/reg_r_2/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[3].m_DIV_Reg/reg_r_1/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[3].m_DIV_Reg/reg_r_2/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[3].m_DIV_Reg/reg_r_1/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[3].m_DIV_Reg/reg_r_2/data_o_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[4].m_DIV_Reg/reg_r_2/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[4].m_DIV_Reg/reg_r_1/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[4].m_DIV_Reg/reg_r_2/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[4].m_DIV_Reg/reg_r_1/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[4].m_DIV_Reg/reg_r_2/data_o_reg[2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[5].m_DIV_Reg/reg_r_2/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[5].m_DIV_Reg/reg_r_1/data_o_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[5].m_DIV_Reg/reg_r_2/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[5].m_DIV_Reg/reg_r_1/data_o_reg[1] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (m_SRTDivider/\m_DIV_Processing_Regs[5].m_DIV_Reg/reg_r_2/data_o_reg[2] )
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3333' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[5].reg_partial/data_o_reg[63]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[5].reg_partial/data_o_reg[57]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[4].reg_partial/data_o_reg[63]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[4].reg_partial/data_o_reg[56]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[63]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[41]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[63]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[48]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[63]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[49]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[63]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[40]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[40]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[41]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[41]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[42]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[41]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[42]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[42]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[43]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[42]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[43]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[43]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[44]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[43]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[44]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[44]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[45]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[44]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[45]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[45]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[46]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[45]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[46]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[46]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[47]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[46]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[47]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[47]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[48]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[47]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[48]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[48]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[49]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[48]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[49]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[48]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[49]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[49]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[50]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[49]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[50]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[49]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[50]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[49]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[50]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[50]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[51]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[50]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[51]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[50]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[51]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[50]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[51]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[51]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[52]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[51]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[52]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[51]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[52]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[51]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[52]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[52]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[53]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[52]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[53]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[52]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[53]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[52]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[53]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[53]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[54]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[53]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[54]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[53]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[54]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[53]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[54]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[54]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[55]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[54]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[55]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[54]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[55]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[54]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[55]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[55]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[56]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[55]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[56]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[55]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[56]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[55]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[56]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[56]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[57]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[56]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[57]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[56]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[57]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[56]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[57]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[4].reg_partial/data_o_reg[56]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[4].reg_partial/data_o_reg[57]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[57]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[0].reg_partial/data_o_reg[62]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[57]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[62]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[57]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[2].reg_partial/data_o_reg[62]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[57]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[3].reg_partial/data_o_reg[62]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[4].reg_partial/data_o_reg[57]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[4].reg_partial/data_o_reg[62]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[5].reg_partial/data_o_reg[57]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[5].reg_partial/data_o_reg[62]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[5].reg_partial/data_o_reg[62]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[5].reg_partial/data_o_reg[58]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[4].reg_partial/data_o_reg[62]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[4].reg_partial/data_o_reg[58]'
+INFO: [Synth 8-3886] merging instance 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[62]' (FDC) to 'm_WallaceMultiplier/m_MUL_0_Reg/reg_partial_products[1].reg_partial/data_o_reg[58]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+DSP Report: Generating DSP mul_mant0, operation Mode is: A*B.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: Generating DSP mul_mant0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: Generating DSP mul_mant0, operation Mode is: A*B.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: Generating DSP mul_mant0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: operator mul_mant0 is absorbed into DSP mul_mant0.
+DSP Report: Generating DSP multiplier/mul_mant0, operation Mode is: A*B.
+DSP Report: operator multiplier/mul_mant0 is absorbed into DSP multiplier/mul_mant0.
+DSP Report: operator multiplier/mul_mant0 is absorbed into DSP multiplier/mul_mant0.
+DSP Report: Generating DSP multiplier/mul_mant0, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator multiplier/mul_mant0 is absorbed into DSP multiplier/mul_mant0.
+DSP Report: operator multiplier/mul_mant0 is absorbed into DSP multiplier/mul_mant0.
+INFO: [Synth 8-5546] ROM "enable_mask" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "enable_mask" won't be mapped to RAM because it is too sparse
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-6841] Block RAM (mem_reg) originally specified as a Byte Wide Write Enable RAM cannot take advantage of ByteWide feature and is implemented with single write enable per RAM due to following reason.
+(address width (17) is more than optimal threshold of 12. Implementing using BWWE will require more logic and timing would be suboptimal. Please use attribute ram_decomp = power if BWWE is desired.)
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__0) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__1) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__2) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__3) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__4) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__5) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__6) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__7) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__8) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__9) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__10) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__11) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__12) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__13) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_0_mux_sel_a_pos_1__14) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__0) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__1) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__2) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__3) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__4) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__5) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__6) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__7) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__8) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__9) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__10) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__11) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__12) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__13) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_1_mux_sel_a_pos_1__14) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__0) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__1) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__2) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__3) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__4) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__5) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__6) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__7) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__8) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__9) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__10) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__11) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__12) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__13) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_2_mux_sel_a_pos_1__14) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__0) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__1) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__2) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__3) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__4) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__5) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__6) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__7) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__8) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__9) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__10) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__11) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__12) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__13) is unused and will be removed from module sdp_bram.
+WARNING: [Synth 8-3332] Sequential element (mem_reg_3_mux_sel_a_pos_1__14) is unused and will be removed from module sdp_bram.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:58 ; elapsed = 00:04:28 . Memory (MB): peak = 2597.438 ; gain = 880.840 ; free physical = 165 ; free virtual = 7341
+---------------------------------------------------------------------------------
+ Sort Area is PipelineCPU__GCB1 mul_mant0_0 : 0 0 : 3446 4760 : Used 1 time 0
+ Sort Area is PipelineCPU__GCB1 mul_mant0_0 : 0 1 : 1314 4760 : Used 1 time 0
+ Sort Area is PipelineCPU__GCB1 mul_mant0_3 : 0 0 : 3446 4760 : Used 1 time 0
+ Sort Area is PipelineCPU__GCB1 mul_mant0_3 : 0 1 : 1314 4760 : Used 1 time 0
+ Sort Area is PipelineCPU__GCB1 multiplier/mul_mant0_4 : 0 0 : 3446 4760 : Used 1 time 0
+ Sort Area is PipelineCPU__GCB1 multiplier/mul_mant0_4 : 0 1 : 1314 4760 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------+------------+---------------+----------------+
+|Module Name | RTL Object | Depth x Width | Implemented As | 
++------------+------------+---------------+----------------+
+|DataMemory  | i_mem      | 32768x31      | LUT            | 
++------------+------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++-------------------+------------+------------------------+---+---+-------------------------+---+---+------------------+--------+--------+
+|Module Name        | RTL Object | PORT A (Depth x Width) | W | R | PORT B (Depth x Width)  | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-------------------+------------+------------------------+---+---+-------------------------+---+---+------------------+--------+--------+
+|m_DataMemory/d_mem | mem_reg    | 128 K x 32(READ_FIRST) | W |   | 128 K x 32(WRITE_FIRST) |   | R | Port A and B     | 0      | 128    | 
++-------------------+------------+------------------------+---+---+-------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++--------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name   | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++--------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|SP_Multiplier | A*B            | 25     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|SP_Multiplier | (PCIN>>17)+A*B | 25     | 8      | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|SP_Multiplier | A*B            | 25     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|SP_Multiplier | (PCIN>>17)+A*B | 25     | 8      | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|SP_Multiplier | A*B            | 25     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|SP_Multiplier | (PCIN>>17)+A*B | 25     | 8      | -      | -      | 31     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++--------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:13 ; elapsed = 00:05:01 . Memory (MB): peak = 2789.516 ; gain = 1072.918 ; free physical = 132 ; free virtual = 7479
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:17 ; elapsed = 00:05:10 . Memory (MB): peak = 2804.516 ; gain = 1087.918 ; free physical = 140 ; free virtual = 7464
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++-------------------+------------+------------------------+---+---+-------------------------+---+---+------------------+--------+--------+
+|Module Name        | RTL Object | PORT A (Depth x Width) | W | R | PORT B (Depth x Width)  | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-------------------+------------+------------------------+---+---+-------------------------+---+---+------------------+--------+--------+
+|m_DataMemory/d_mem | mem_reg    | 128 K x 32(READ_FIRST) | W |   | 128 K x 32(WRITE_FIRST) |   | R | Port A and B     | 0      | 128    | 
++-------------------+------------+------------------------+---+---+-------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_0_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_0_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_0_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_0_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_0_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_0_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_0_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_0_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_1_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_1_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_1_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_1_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_1_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_1_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_1_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_1_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_2_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_2_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_2_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_2_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_2_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_2_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_2_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_2_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_3_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_3_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_3_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_3_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_3_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_3_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_3_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_0_3_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_0_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_0_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_0_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_0_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_0_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_0_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_0_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_0_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_1_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_1_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_1_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_1_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_1_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_1_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_1_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_1_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_2_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_2_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_2_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_2_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_2_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_2_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_2_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_2_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_3_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_3_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_3_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_3_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_3_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_3_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_3_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_1_3_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_0_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_0_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_0_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_0_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_0_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_0_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_0_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_0_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_1_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_1_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_1_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_1_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_1_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_1_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_1_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_1_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_2_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_2_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_2_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_2_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_2_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_2_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_2_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_2_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_3_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_3_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_3_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_3_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_3_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_3_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_3_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_2_3_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_3_0_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_3_0_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_3_0_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_0/m_DataMemory/d_mem/mem_reg_3_0_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Common 17-14] Message 'Synth 8-7052' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-7052' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:18 ; elapsed = 00:05:32 . Memory (MB): peak = 2826.020 ; gain = 1109.422 ; free physical = 134 ; free virtual = 6411
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:21 ; elapsed = 00:05:52 . Memory (MB): peak = 2958.332 ; gain = 1241.734 ; free physical = 174 ; free virtual = 5997
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:21 ; elapsed = 00:05:52 . Memory (MB): peak = 2958.332 ; gain = 1241.734 ; free physical = 174 ; free virtual = 5997
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:21 ; elapsed = 00:05:54 . Memory (MB): peak = 2961.473 ; gain = 1244.875 ; free physical = 151 ; free virtual = 5974
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:21 ; elapsed = 00:05:54 . Memory (MB): peak = 2961.473 ; gain = 1244.875 ; free physical = 151 ; free virtual = 5974
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:21 ; elapsed = 00:05:55 . Memory (MB): peak = 2982.285 ; gain = 1265.688 ; free physical = 142 ; free virtual = 5966
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:21 ; elapsed = 00:05:55 . Memory (MB): peak = 2982.285 ; gain = 1265.688 ; free physical = 142 ; free virtual = 5966
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------+-----------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name | RTL Name                                                                                      | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------+-----------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[2].m_DIV_Reg/reg_r_1/data_o_reg[31]  | 4      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[3].m_DIV_Reg/reg_r_1/data_o_reg[31]  | 5      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[4].m_DIV_Reg/reg_r_1/data_o_reg[31]  | 6      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[5].m_DIV_Reg/reg_r_1/data_o_reg[31]  | 7      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[6].m_DIV_Reg/reg_r_1/data_o_reg[31]  | 8      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[7].m_DIV_Reg/reg_r_1/data_o_reg[31]  | 9      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[8].m_DIV_Reg/reg_r_1/data_o_reg[31]  | 10     | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[9].m_DIV_Reg/reg_r_1/data_o_reg[31]  | 11     | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[10].m_DIV_Reg/reg_r_1/data_o_reg[31] | 12     | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[11].m_DIV_Reg/reg_r_1/data_o_reg[31] | 13     | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[12].m_DIV_Reg/reg_r_1/data_o_reg[31] | 14     | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[13].m_DIV_Reg/reg_r_1/data_o_reg[31] | 15     | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_Processing_Regs[14].m_DIV_Reg/reg_r_1/data_o_reg[31] | 16     | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_start/data_o_reg[0]                       | 18     | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_shift/data_o_reg[4]                       | 18     | 5     | YES          | NO                 | YES               | 5      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_d_sign/data_o_reg[0]                      | 18     | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_unsign/data_o_reg[0]                      | 18     | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_rem/data_o_reg[0]                         | 18     | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_r/data_o_reg[30]                          | 18     | 31    | YES          | NO                 | YES               | 31     | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_pos_q/data_o_reg[31]                      | 11     | 14    | YES          | NO                 | YES               | 14     | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_pos_q/data_o_reg[17]                      | 10     | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_pos_q/data_o_reg[15]                      | 9      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_pos_q/data_o_reg[13]                      | 8      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_pos_q/data_o_reg[11]                      | 7      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_pos_q/data_o_reg[9]                       | 6      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_pos_q/data_o_reg[7]                       | 5      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_pos_q/data_o_reg[5]                       | 4      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_neg_q/data_o_reg[29]                      | 11     | 12    | YES          | NO                 | YES               | 12     | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_neg_q/data_o_reg[17]                      | 10     | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_neg_q/data_o_reg[15]                      | 9      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_neg_q/data_o_reg[13]                      | 8      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_neg_q/data_o_reg[11]                      | 7      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_neg_q/data_o_reg[9]                       | 6      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_neg_q/data_o_reg[7]                       | 5      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_neg_q/data_o_reg[5]                       | 4      | 2     | YES          | NO                 | YES               | 2      | 0       | 
+|Computer    | m_core0/m_MUL_DIV_top/m_SRTDivider/m_DIV_17_Reg/reg_r_sign/data_o_reg[0]                      | 18     | 1     | YES          | NO                 | YES               | 1      | 0       | 
++------------+-----------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++--------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name   | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++--------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|SP_Multiplier | A'*B'          | 24     | 17     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|SP_Multiplier | PCIN>>17+A'*B' | 24     | 7      | -      | -      | 31     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|SP_Multiplier | A'*B'          | 24     | 17     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|SP_Multiplier | PCIN>>17+A'*B' | 24     | 7      | -      | -      | 31     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|SP_Multiplier | A'*B'          | 24     | 17     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|SP_Multiplier | PCIN>>17+A'*B' | 24     | 7      | -      | -      | 31     | 1    | 1    | -    | -    | -     | 0    | 0    | 
++--------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |   825|
+|3     |DSP48E1  |     6|
+|4     |LUT1     |   897|
+|5     |LUT2     |  2664|
+|6     |LUT3     |  2167|
+|7     |LUT4     |  2474|
+|8     |LUT5     |  2611|
+|9     |LUT6     | 25384|
+|10    |MUXF7    |  9104|
+|11    |MUXF8    |  2147|
+|12    |RAMB36E1 |   128|
+|109   |SRL16E   |   121|
+|110   |FDCE     | 11313|
+|111   |FDPE     |     7|
+|112   |FDRE     |  2391|
+|113   |FDSE     |    20|
+|114   |IBUF     |     3|
+|115   |OBUF     |     5|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:21 ; elapsed = 00:05:55 . Memory (MB): peak = 2982.285 ; gain = 1265.688 ; free physical = 142 ; free virtual = 5966
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 293 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:17 ; elapsed = 00:05:55 . Memory (MB): peak = 2986.199 ; gain = 1167.102 ; free physical = 8305 ; free virtual = 14933
+Synthesis Optimization Complete : Time (s): cpu = 00:02:21 ; elapsed = 00:06:01 . Memory (MB): peak = 2986.199 ; gain = 1269.602 ; free physical = 8303 ; free virtual = 14924
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.33 ; elapsed = 00:00:00.31 . Memory (MB): peak = 2986.199 ; gain = 0.000 ; free physical = 8285 ; free virtual = 14917
+INFO: [Netlist 29-17] Analyzing 12210 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2986.199 ; gain = 0.000 ; free physical = 8243 ; free virtual = 14903
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: a1eb96c2
+INFO: [Common 17-83] Releasing license: Synthesis
+489 Infos, 312 Warnings, 2 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:37 ; elapsed = 00:06:30 . Memory (MB): peak = 2986.199 ; gain = 1372.906 ; free physical = 8148 ; free virtual = 14838
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 8964.058; main = 1640.061; forked = 8323.493
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 17671.184; main = 2982.289; forked = 15077.664
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.51 . Memory (MB): peak = 3006.297 ; gain = 0.000 ; free physical = 8075 ; free virtual = 14826
+INFO: [Common 17-1381] The checkpoint '/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/soc/soc.runs/synth_1/Computer.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file Computer_utilization_synth.rpt -pb Computer_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Apr  7 19:13:44 2026...

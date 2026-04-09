@@ -1,0 +1,774 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sat Apr  4 16:27:05 2026
+# Process ID         : 13616
+# Current directory  : /home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/soc.runs/synth_1
+# Command line       : vivado -log Computer.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Computer.tcl
+# Log file           : /home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/soc.runs/synth_1/Computer.vds
+# Journal file       : /home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/soc.runs/synth_1/vivado.jou
+# Running On         : lichihhsuan-VirtualBox
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12700H
+# CPU Frequency      : 2687.998 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 2
+# Host memory        : 10640 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 12787 MB
+# Available Virtual  : 8253 MB
+#-----------------------------------------------------------
+source Computer.tcl -notrace
+Command: synth_design -top Computer -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 13656
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 2198.902 ; gain = 480.156 ; free physical = 4081 ; free virtual = 6668
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'csr_exception_r', assumed default net type 'wire' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:50]
+INFO: [Synth 8-11241] undeclared symbol 'csr_wr_valid_r', assumed default net type 'wire' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:57]
+INFO: [Synth 8-11241] undeclared symbol 'csr_wr_data_r', assumed default net type 'wire' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:59]
+WARNING: [Synth 8-8895] 'csr_wr_valid_r' is already implicitly declared on line 57 [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:77]
+WARNING: [Synth 8-8895] 'csr_wr_data_r' is already implicitly declared on line 59 [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:79]
+WARNING: [Synth 8-8895] 'csr_exception_r' is already implicitly declared on line 50 [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:80]
+WARNING: [Synth 8-11065] parameter 'SIZE' becomes localparam in 'DataMemory' with formal parameter declaration list [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:26]
+WARNING: [Synth 8-6901] identifier 'opcode' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:76]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:82]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:82]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:85]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:89]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:89]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:89]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:93]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:93]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:93]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:93]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:93]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:97]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:97]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:97]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:97]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:97]
+WARNING: [Synth 8-6901] identifier 'ID_inst_out' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:102]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:51]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:51]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:56]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:56]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:60]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:60]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:65]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:65]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:70]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:70]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:75]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:75]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:80]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:80]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:85]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:85]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:90]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:90]
+WARNING: [Synth 8-6901] identifier 'enable' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:94]
+WARNING: [Synth 8-6901] identifier 'enable_mask' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:94]
+INFO: [Synth 8-11241] undeclared symbol 'sub', assumed default net type 'wire' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/QuotientSelect.v:56]
+WARNING: [Synth 8-8895] 'sub' is already implicitly declared on line 56 [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/QuotientSelect.v:61]
+WARNING: [Synth 8-6901] identifier 'r_pos_q_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:49]
+WARNING: [Synth 8-6901] identifier 'r_neg_q_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:49]
+WARNING: [Synth 8-6901] identifier 'r_r_1_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:50]
+WARNING: [Synth 8-6901] identifier 'r_r_2_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:50]
+WARNING: [Synth 8-6901] identifier 'r_pos_q_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:56]
+WARNING: [Synth 8-6901] identifier 'r_neg_q_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:56]
+WARNING: [Synth 8-6901] identifier 'r_r_1_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:57]
+WARNING: [Synth 8-6901] identifier 'r_r_2_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:57]
+WARNING: [Synth 8-6901] identifier 'r_shift_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:57]
+WARNING: [Synth 8-6901] identifier 'r_d_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:58]
+WARNING: [Synth 8-6901] identifier 'r_r_sign_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:60]
+WARNING: [Synth 8-6901] identifier 'r_d_sign_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:60]
+WARNING: [Synth 8-6901] identifier 'r_unsign_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:60]
+WARNING: [Synth 8-6901] identifier 'r_r_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:61]
+WARNING: [Synth 8-6901] identifier 'r_r_sign_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:61]
+WARNING: [Synth 8-6901] identifier 'r_unsign_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:61]
+WARNING: [Synth 8-6901] identifier 'r_rem_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:63]
+WARNING: [Synth 8-6901] identifier 'r_start_o' is used before its declaration [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:64]
+INFO: [Synth 8-6157] synthesizing module 'Computer' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Computer.v:5]
+INFO: [Synth 8-6157] synthesizing module 'DataMemory' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:1]
+	Parameter I_MEM_DEPTH bound to: 15 - type: integer 
+	Parameter D_MEM_DEPTH bound to: 17 - type: integer 
+	Parameter D_INIT_FILE bound to: dmem.hex - type: string 
+	Parameter I_INIT_FILE bound to: imem.hex - type: string 
+INFO: [Synth 8-3876] $readmem data file 'imem.hex' is read successfully [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:32]
+INFO: [Synth 8-6157] synthesizing module 'sdp_bram' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:68]
+	Parameter ADDR_BITS bound to: 17 - type: integer 
+	Parameter INIT_FILE bound to: dmem.hex - type: string 
+INFO: [Synth 8-3876] $readmem data file 'dmem.hex' is read successfully [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:95]
+INFO: [Synth 8-6155] done synthesizing module 'sdp_bram' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:68]
+WARNING: [Synth 8-689] width (30) of port connection 'addr_a' does not match port width (17) of module 'sdp_bram' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:56]
+WARNING: [Synth 8-689] width (30) of port connection 'addr_b' does not match port width (17) of module 'sdp_bram' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:60]
+INFO: [Synth 8-6155] done synthesizing module 'DataMemory' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DataMemory.v:1]
+INFO: [Synth 8-6157] synthesizing module 'timer64' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/timer64.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'timer64' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/timer64.v:23]
+INFO: [Synth 8-6157] synthesizing module 'uart_tx' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/uart_tx.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'uart_tx' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/uart_tx.v:10]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/uart_rx.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/uart_rx.v:10]
+INFO: [Synth 8-6157] synthesizing module 'PipelineCPU' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineCPU.v:2]
+INFO: [Synth 8-6157] synthesizing module 'PipelineCtrl' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineCtrl.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'PipelineCtrl' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineCtrl.v:3]
+INFO: [Synth 8-6157] synthesizing module 'Fetch' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Fetch.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PC' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PC.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'PC' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PC.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Fetch' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Fetch.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Decode' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ID_Reg' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ID_Reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized0' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized0' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ID_Reg' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ID_Reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Control' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Control.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'Control' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Control.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'Decode' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Decode.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Register' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Register.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Register' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Register.v:1]
+INFO: [Synth 8-6157] synthesizing module 'FRegister' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FRegister.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'FRegister' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Exec' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Exec.v:2]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized1' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized1' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized2' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized2' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized3' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized3' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized4' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized4' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized5' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized5' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ForwardUnit' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ForwardUnit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ForwardUnit' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ForwardUnit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Mux2to1' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Mux2to1.v:1]
+	Parameter size bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Mux2to1' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Mux2to1.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ALU_top' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU_top.v:3]
+INFO: [Synth 8-6157] synthesizing module 'ALU' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU.v:4]
+INFO: [Synth 8-6157] synthesizing module 'ALU_barrel_shifter' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU_barrel_shifter.v:4]
+INFO: [Synth 8-226] default block is never used [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU_barrel_shifter.v:44]
+INFO: [Synth 8-6155] done synthesizing module 'ALU_barrel_shifter' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU_barrel_shifter.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'ALU' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'ALU_top' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/ALU_top.v:3]
+INFO: [Synth 8-6157] synthesizing module 'BypassUnit' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/BypassUnit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'BypassUnit' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/BypassUnit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'BranchUnit' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/BranchUnit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'BranchUnit' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/BranchUnit.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Exec' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Exec.v:2]
+INFO: [Synth 8-6157] synthesizing module 'MUL_DIV_top' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/MUL_DIV_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'WallaceMultiplier' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/WallaceMultiplier.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Booth4Decode' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Booth4Decode.v:1]
+INFO: [Synth 8-226] default block is never used [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Booth4Decode.v:17]
+INFO: [Synth 8-6155] done synthesizing module 'Booth4Decode' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Booth4Decode.v:1]
+WARNING: [Synth 8-693] zero replication count - replication ignored [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/WallaceMultiplier.v:80]
+INFO: [Synth 8-6157] synthesizing module 'Compressor42' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Compressor42.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Compressor42' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Compressor42.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Compressor32' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Compressor32.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Compressor32' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Compressor32.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MUL_Reg' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/MUL_Reg.v:1]
+	Parameter SIZE bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized6' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 64 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized6' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'MUL_Reg' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/MUL_Reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'MUL_Reg__parameterized0' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/MUL_Reg.v:1]
+	Parameter SIZE bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'MUL_Reg__parameterized0' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/MUL_Reg.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'WallaceMultiplier' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/WallaceMultiplier.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SRTDivider' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:1]
+INFO: [Synth 8-6157] synthesizing module 'QuotientSelect' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/QuotientSelect.v:1]
+INFO: [Synth 8-6157] synthesizing module 'Compressor32__parameterized0' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Compressor32.v:1]
+	Parameter WIDTH bound to: 66 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Compressor32__parameterized0' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Compressor32.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'QuotientSelect' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/QuotientSelect.v:1]
+INFO: [Synth 8-6157] synthesizing module 'DIV_Reg' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DIV_Reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized7' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 34 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized7' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized8' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 66 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized8' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'DIV_Reg' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DIV_Reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'DivideLeftShift' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DivideLeftShift.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'DivideLeftShift' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/DivideLeftShift.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SRTDivider' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SRTDivider.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'MUL_DIV_top' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/MUL_DIV_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'FPU_top' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Adder' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Decoder' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Decoder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Decoder' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Decoder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Encoder' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Encoder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Encoder' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Encoder.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Adder' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Compare' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Compare.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Compare' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Compare.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Convert' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Convert.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Convert' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Convert.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Multiplier' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Multiplier' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Divider' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Divider' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Sqrt' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:1]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:85]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Sqrt' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Min_Max' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Min_Max.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Min_Max' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Min_Max.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Fused' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Fused.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Fused' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Fused.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Classifier' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Classifier.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Classifier' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Classifier.v:1]
+INFO: [Synth 8-6157] synthesizing module 'SP_Fsgnj' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Fsgnj.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'SP_Fsgnj' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Fsgnj.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'FPU_top' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/FPU_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'lsu' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu.v:7]
+	Parameter DEPTH bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'lsu_queue' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu_queue.v:5]
+	Parameter DATASIZE bound to: 78 - type: integer 
+	Parameter LENGTH bound to: 32 - type: integer 
+	Parameter DEPTH bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'lsu_queue' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu_queue.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'lsu' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu.v:7]
+INFO: [Synth 8-6157] synthesizing module 'mmu' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu.v:7]
+	Parameter MMU_SUPPORT bound to: 1 - type: integer 
+	Parameter ADDR_ERROR_DETECT bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mmu_cache_ctrl' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_cache_ctrl.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'mmu_cache_ctrl' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_cache_ctrl.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mmu_tlb' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_tlb.v:5]
+	Parameter PPN_SIZE bound to: 20 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mmu_tlb' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_tlb.v:5]
+INFO: [Synth 8-6157] synthesizing module 'mmu_ptw' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_ptw.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'mmu_ptw' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_ptw.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'mmu' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu.v:7]
+INFO: [Synth 8-6157] synthesizing module 'CSR' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:3]
+INFO: [Synth 8-6157] synthesizing module 'CSRFile' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSRFile.v:44]
+INFO: [Synth 8-6155] done synthesizing module 'CSRFile' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSRFile.v:44]
+INFO: [Synth 8-6155] done synthesizing module 'CSR' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSR.v:3]
+INFO: [Synth 8-6157] synthesizing module 'Writeback' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Writeback.v:2]
+INFO: [Synth 8-6157] synthesizing module 'WB_Reg' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/WB_Reg.v:1]
+INFO: [Synth 8-6157] synthesizing module 'PipelineRegister__parameterized9' [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+	Parameter WIDTH bound to: 6 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'PipelineRegister__parameterized9' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineRegister.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'WB_Reg' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/WB_Reg.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Writeback' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Writeback.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'PipelineCPU' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineCPU.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'Computer' (0#1) [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Computer.v:5]
+WARNING: [Synth 8-7137] Register flag_invalid_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:66]
+WARNING: [Synth 8-7137] Register flag_overflow_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:67]
+WARNING: [Synth 8-7137] Register flag_underflow_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:68]
+WARNING: [Synth 8-7137] Register flag_inexact_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:69]
+WARNING: [Synth 8-7137] Register operand_a_reg_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:36]
+WARNING: [Synth 8-7137] Register operand_b_reg_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:37]
+WARNING: [Synth 8-7137] Register final_sign_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:38]
+WARNING: [Synth 8-7137] Register final_exp_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:38]
+WARNING: [Synth 8-7137] Register final_mant_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:38]
+WARNING: [Synth 8-7137] Register exp_diff_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:110]
+WARNING: [Synth 8-7137] Register mant_larger_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:111]
+WARNING: [Synth 8-7137] Register temp_smaller_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:112]
+WARNING: [Synth 8-7137] Register mant_smaller_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:113]
+WARNING: [Synth 8-7137] Register s_bit_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:126]
+WARNING: [Synth 8-7137] Register mant_sum_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:128]
+WARNING: [Synth 8-7137] Register lsb_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:143]
+WARNING: [Synth 8-7137] Register g_bit_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:144]
+WARNING: [Synth 8-7137] Register r_bit_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:145]
+WARNING: [Synth 8-7137] Register round_up_reg in module SP_Adder has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Adder.v:154]
+WARNING: [Synth 8-7137] Register flag_invalid_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:63]
+WARNING: [Synth 8-7137] Register flag_overflow_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:64]
+WARNING: [Synth 8-7137] Register flag_underflow_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:65]
+WARNING: [Synth 8-7137] Register flag_inexact_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:66]
+WARNING: [Synth 8-7137] Register operand_a_reg_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:35]
+WARNING: [Synth 8-7137] Register operand_b_reg_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:36]
+WARNING: [Synth 8-7137] Register final_sign_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:37]
+WARNING: [Synth 8-7137] Register final_exp_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:37]
+WARNING: [Synth 8-7137] Register final_mant_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:37]
+WARNING: [Synth 8-7137] Register exp_diff_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:92]
+WARNING: [Synth 8-7137] Register mant_a_mul_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:93]
+WARNING: [Synth 8-7137] Register mant_b_mul_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:94]
+WARNING: [Synth 8-7137] Register mul_mant_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:118]
+WARNING: [Synth 8-7137] Register denorm_1st_neg_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:119]
+WARNING: [Synth 8-7137] Register lsb_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:142]
+WARNING: [Synth 8-7137] Register g_bit_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:143]
+WARNING: [Synth 8-7137] Register r_bit_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:144]
+WARNING: [Synth 8-7137] Register s_bit_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:145]
+WARNING: [Synth 8-7137] Register round_up_reg in module SP_Multiplier has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Multiplier.v:160]
+WARNING: [Synth 8-7137] Register flag_invalid_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:73]
+WARNING: [Synth 8-7137] Register flag_divbyzero_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:74]
+WARNING: [Synth 8-7137] Register flag_overflow_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:75]
+WARNING: [Synth 8-7137] Register flag_underflow_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:76]
+WARNING: [Synth 8-7137] Register flag_inexact_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:77]
+WARNING: [Synth 8-7137] Register operand_a_reg_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:36]
+WARNING: [Synth 8-7137] Register operand_b_reg_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:37]
+WARNING: [Synth 8-7137] Register final_exp_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:38]
+WARNING: [Synth 8-7137] Register final_mant_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:38]
+WARNING: [Synth 8-7137] Register exp_diff_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:105]
+WARNING: [Synth 8-7137] Register mant_a_div_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:106]
+WARNING: [Synth 8-7137] Register mant_b_div_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:107]
+WARNING: [Synth 8-7137] Register dividend_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:123]
+WARNING: [Synth 8-7137] Register divisor_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:124]
+WARNING: [Synth 8-7137] Register count_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:125]
+WARNING: [Synth 8-7137] Register quotient_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:133]
+WARNING: [Synth 8-7137] Register lsb_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:156]
+WARNING: [Synth 8-7137] Register g_bit_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:157]
+WARNING: [Synth 8-7137] Register r_bit_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:158]
+WARNING: [Synth 8-7137] Register s_bit_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:159]
+WARNING: [Synth 8-7137] Register round_up_reg in module SP_Divider has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Divider.v:167]
+WARNING: [Synth 8-7137] Register flag_invalid_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:58]
+WARNING: [Synth 8-7137] Register flag_inexact_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:59]
+WARNING: [Synth 8-7137] Register operand_a_reg_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:20]
+WARNING: [Synth 8-7137] Register y_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:63]
+WARNING: [Synth 8-7137] Register result_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:69]
+WARNING: [Synth 8-7137] Register mult_a_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:48]
+WARNING: [Synth 8-7137] Register mult_b_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:48]
+WARNING: [Synth 8-7137] Register mult_start_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:48]
+WARNING: [Synth 8-7137] Register mult_time_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:77]
+WARNING: [Synth 8-7137] Register loop_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:78]
+WARNING: [Synth 8-7137] Register x2_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:87]
+WARNING: [Synth 8-7137] Register sub_b_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:47]
+WARNING: [Synth 8-7137] Register sub_start_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:47]
+WARNING: [Synth 8-7137] Register div_b_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:49]
+WARNING: [Synth 8-7137] Register div_start_reg in module SP_Sqrt has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/SP_Sqrt.v:49]
+WARNING: [Synth 8-6014] Unused sequential element pop_pre_reg was removed.  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu.v:345]
+WARNING: [Synth 8-6014] Unused sequential element resp_valid_pre_reg was removed.  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu.v:399]
+WARNING: [Synth 8-7137] Register u_data_reg in module lsu has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu.v:199]
+WARNING: [Synth 8-7137] Register u_addr_reg in module lsu has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/lsu.v:200]
+WARNING: [Synth 8-6014] Unused sequential element i_valid_r_reg was removed.  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/mmu_cache_ctrl.v:54]
+WARNING: [Synth 8-6014] Unused sequential element csr_medelegh_q_reg was removed.  [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/CSRFile.v:480]
+WARNING: [Synth 8-7129] Port d_mem_addr_i[31] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[30] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[29] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[28] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[27] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[26] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[25] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[24] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[23] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[22] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[21] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[20] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[19] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[18] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[17] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[16] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[15] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[14] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[13] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[12] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[11] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[10] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[9] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[8] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[7] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[6] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[5] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[4] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[3] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[2] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[1] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_addr_i[0] in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_wr_en_i in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port d_mem_rd_en_i in module CSRFile is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[30] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[29] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[28] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[27] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[26] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[25] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[24] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[23] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[22] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[21] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port satp_i[20] in module mmu_ptw is either unconnected or has no load
+WARNING: [Synth 8-7129] Port priv_i[1] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port priv_i[0] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cdma_exception_i[1] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cdma_exception_i[0] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dcache_exception_i[1] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port dcache_exception_i[0] in module mmu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mmu_exe_excpt_i in module lsu is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[30] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[29] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[28] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[27] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[26] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[25] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[24] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[23] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[22] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[21] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[20] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[19] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[18] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[17] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[16] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[15] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[14] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[13] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[12] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[11] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[10] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[9] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[8] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[7] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[6] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[5] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[4] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[3] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[2] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[1] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port operand_b[0] in module SP_Fsgnj is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Classifier is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Classifier is either unconnected or has no load
+WARNING: [Synth 8-7129] Port mantissa_in[23] in module SP_Encoder is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Min_Max is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Min_Max is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Convert is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Convert is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module SP_Compare is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst_n in module SP_Compare is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2[4] in module FPU_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2[3] in module FPU_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2[2] in module FPU_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rs2[1] in module FPU_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pos_q[31] in module QuotientSelect is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pos_q[30] in module QuotientSelect is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:12 . Memory (MB): peak = 2459.152 ; gain = 740.406 ; free physical = 3793 ; free virtual = 6386
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:12 . Memory (MB): peak = 2459.152 ; gain = 740.406 ; free physical = 3792 ; free virtual = 6385
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:12 . Memory (MB): peak = 2459.152 ; gain = 740.406 ; free physical = 3792 ; free virtual = 6385
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.2 ; elapsed = 00:00:00 . Memory (MB): peak = 2459.152 ; gain = 0.000 ; free physical = 3792 ; free virtual = 6386
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0_board.xdc]
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0_board.xdc]
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc]
+WARNING: [Vivado 12-584] No ports matched 'clk_in1'. [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc:53]
+CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports clk_in1]'. [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc:53]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+WARNING: [Vivado 12-180] No cells matched '*adv*'. [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc:57]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc:57]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Computer_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Computer_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/constraints.xdc]
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/constraints.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Computer_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Computer_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Computer_propImpl.xdc]
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Computer_propImpl.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/Computer_propImpl.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/Computer_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/Computer_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/dont_touch.xdc]
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/dont_touch.xdc]
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineCPU_ooc.xdc]
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/PipelineCPU_ooc.xdc]
+Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0_ooc.xdc]
+Finished Parsing XDC File [/home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/src/clk_wiz_0_ooc.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2557.586 ; gain = 0.000 ; free physical = 3768 ; free virtual = 6376
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.14 ; elapsed = 00:00:00.13 . Memory (MB): peak = 2557.621 ; gain = 0.000 ; free physical = 3767 ; free virtual = 6376
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:26 ; elapsed = 00:00:31 . Memory (MB): peak = 2557.621 ; gain = 838.875 ; free physical = 3753 ; free virtual = 6362
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:26 ; elapsed = 00:00:31 . Memory (MB): peak = 2565.590 ; gain = 846.844 ; free physical = 3753 ; free virtual = 6362
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:26 ; elapsed = 00:00:31 . Memory (MB): peak = 2565.590 ; gain = 846.844 ; free physical = 3753 ; free virtual = 6362
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_r_reg' in module 'uart_tx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_r_reg' in module 'uart_rx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'SP_Adder'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'SP_Multiplier'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'SP_Divider'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'SP_Sqrt'
+INFO: [Synth 8-802] inferred FSM for state register 'fsm_state_reg' in module 'mmu_ptw'
+WARNING: [Synth 8-6841] Block RAM (mem_reg) originally specified as a Byte Wide Write Enable RAM cannot take advantage of ByteWide feature and is implemented with single write enable per RAM due to following reason.
+(address width (17) is more than optimal threshold of 12. Implementing using BWWE will require more logic and timing would be suboptimal. Please use attribute ram_decomp = power if BWWE is desired.)
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE |                              100 |                               10
+               S_TX_SEND |                              010 |                               01
+               S_END_BIT |                              001 |                               00
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_r_reg' using encoding 'one-hot' in module 'uart_tx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE |                            00001 |                              101
+             S_START_BIT |                            00010 |                              001
+              S_READ_BIT |                            00100 |                              010
+               S_END_BIT |                            01000 |                              011
+              S_CLEAN_UP |                            10000 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_r_reg' using encoding 'one-hot' in module 'uart_rx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 WAITING |                              000 |                             0000
+             SPECIAL_VAL |                              001 |                             0001
+            NORMAL_CAL_0 |                              010 |                             0010
+            NORMAL_CAL_1 |                              011 |                             0011
+            NORMAL_CAL_2 |                              100 |                             0100
+              ROUNDING_0 |                              101 |                             0101
+              ROUNDING_1 |                              110 |                             0110
+                   READY |                              111 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'SP_Adder'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 WAITING |                              000 |                             0000
+             SPECIAL_VAL |                              001 |                             0001
+               NORMALIZE |                              010 |                             0010
+            NORMAL_CAL_0 |                              011 |                             0011
+            NORMAL_CAL_1 |                              100 |                             0100
+              ROUNDING_0 |                              101 |                             0101
+              ROUNDING_1 |                              110 |                             0110
+                   READY |                              111 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'SP_Multiplier'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 WAITING |                             0000 |                             0000
+             SPECIAL_VAL |                             0001 |                             0001
+               NORMALIZE |                             0010 |                             0010
+              MANT_DIV_0 |                             0011 |                             0011
+              MANT_DIV_1 |                             0100 |                             0100
+            NORMAL_CAL_0 |                             0101 |                             0101
+              ROUNDING_0 |                             0110 |                             0111
+              ROUNDING_1 |                             0111 |                             1000
+             FINAL_CHECK |                             1000 |                             1001
+                   READY |                             1001 |                             1010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'SP_Divider'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 WAITING |                              000 |                             0000
+             SPECIAL_VAL |                              001 |                             0001
+                MULTIPLY |                              010 |                             0100
+                     SUB |                              011 |                             0011
+                     DIV |                              100 |                             0101
+                   READY |                              101 |                             1000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'SP_Sqrt'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE1 |                             0001 |                               00
+                  iSTATE |                             0010 |                               01
+*
+                 iSTATE2 |                             0100 |                               11
+                 iSTATE0 |                             1000 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'fsm_state_reg' using encoding 'one-hot' in module 'mmu_ptw'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:37 ; elapsed = 00:00:42 . Memory (MB): peak = 2565.590 ; gain = 846.844 ; free physical = 3746 ; free virtual = 6362
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   66 Bit       Adders := 1     
+	   2 Input   64 Bit       Adders := 3     
+	   3 Input   51 Bit       Adders := 2     
+	   2 Input   34 Bit       Adders := 1     
+	   3 Input   32 Bit       Adders := 7     
+	   2 Input   32 Bit       Adders := 28    
+	   2 Input   29 Bit       Adders := 4     
+	   3 Input   28 Bit       Adders := 3     
+	   2 Input   28 Bit       Adders := 3     
+	   2 Input   24 Bit       Adders := 3     
+	   2 Input    9 Bit       Adders := 6     
+	   2 Input    8 Bit       Adders := 27    
+	   3 Input    8 Bit       Adders := 6     
+	  32 Input    8 Bit       Adders := 1     
+	   3 Input    7 Bit       Adders := 16    
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 32    
+	  31 Input    5 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 3     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    3 Bit       Adders := 2     
++---XORs : 
+	   3 Input     66 Bit         XORs := 16    
+	   4 Input     64 Bit         XORs := 7     
+	   2 Input     64 Bit         XORs := 7     
+	   3 Input     64 Bit         XORs := 1     
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 11    
++---Registers : 
+	               78 Bit    Registers := 32    
+	               66 Bit    Registers := 36    
+	               64 Bit    Registers := 10    
+	               51 Bit    Registers := 4     
+	               48 Bit    Registers := 3     
+	               34 Bit    Registers := 36    
+	               32 Bit    Registers := 278   
+	               29 Bit    Registers := 2     
+	               28 Bit    Registers := 12    
+	               24 Bit    Registers := 18    
+	               20 Bit    Registers := 2     
+	               12 Bit    Registers := 1     
+	                9 Bit    Registers := 1     
+	                8 Bit    Registers := 13    
+	                7 Bit    Registers := 1     
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 25    
+	                4 Bit    Registers := 5     
+	                3 Bit    Registers := 7     
+	                2 Bit    Registers := 5     
+	                1 Bit    Registers := 238   
++---RAMs : 
+	            4096K Bit	(131072 X 32 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   78 Bit        Muxes := 2     
+	   2 Input   66 Bit        Muxes := 37    
+	   2 Input   64 Bit        Muxes := 46    
+	   2 Input   63 Bit        Muxes := 2     
+	   2 Input   62 Bit        Muxes := 1     
+	   2 Input   61 Bit        Muxes := 1     
+	   2 Input   60 Bit        Muxes := 1     
+	   2 Input   59 Bit        Muxes := 1     
+	   2 Input   58 Bit        Muxes := 1     
+	   2 Input   57 Bit        Muxes := 1     
+	   2 Input   56 Bit        Muxes := 1     
+	   2 Input   55 Bit        Muxes := 1     
+	   2 Input   54 Bit        Muxes := 1     
+	   2 Input   53 Bit        Muxes := 1     
+	   2 Input   52 Bit        Muxes := 1     
+	   2 Input   51 Bit        Muxes := 1     
+	  10 Input   51 Bit        Muxes := 4     
+	   2 Input   50 Bit        Muxes := 1     
+	   2 Input   49 Bit        Muxes := 1     
+	   2 Input   48 Bit        Muxes := 10    
+	   8 Input   48 Bit        Muxes := 6     
+	   2 Input   47 Bit        Muxes := 1     
+	   2 Input   46 Bit        Muxes := 1     
+	   2 Input   45 Bit        Muxes := 1     
+	   2 Input   44 Bit        Muxes := 1     
+	   2 Input   43 Bit        Muxes := 1     
+	   2 Input   42 Bit        Muxes := 1     
+	   2 Input   41 Bit        Muxes := 1     
+	   2 Input   40 Bit        Muxes := 1     
+	   2 Input   39 Bit        Muxes := 1     
+	   2 Input   38 Bit        Muxes := 1     
+	   2 Input   37 Bit        Muxes := 1     
+	   2 Input   36 Bit        Muxes := 1     
+	   2 Input   35 Bit        Muxes := 1     
+	   2 Input   34 Bit        Muxes := 68    
+	   2 Input   33 Bit        Muxes := 2     
+	   5 Input   32 Bit        Muxes := 33    
+	   2 Input   32 Bit        Muxes := 221   
+	   4 Input   32 Bit        Muxes := 10    
+	   3 Input   32 Bit        Muxes := 3     
+	   8 Input   32 Bit        Muxes := 6     
+	  10 Input   32 Bit        Muxes := 2     
+	   6 Input   32 Bit        Muxes := 6     
+	   2 Input   29 Bit        Muxes := 2     
+	  10 Input   29 Bit        Muxes := 2     
+	   2 Input   28 Bit        Muxes := 15    
+	   8 Input   28 Bit        Muxes := 3     
+	   2 Input   24 Bit        Muxes := 42    
+	   8 Input   24 Bit        Muxes := 12    
+	   3 Input   24 Bit        Muxes := 3     
+	  10 Input   24 Bit        Muxes := 6     
+	   2 Input   20 Bit        Muxes := 6     
+	   2 Input   13 Bit        Muxes := 2     
+	   2 Input   12 Bit        Muxes := 2     
+	   2 Input   10 Bit        Muxes := 2     
+	   2 Input    9 Bit        Muxes := 1     
+	   5 Input    8 Bit        Muxes := 3     
+	   2 Input    8 Bit        Muxes := 40    
+	   8 Input    8 Bit        Muxes := 9     
+	   4 Input    8 Bit        Muxes := 1     
+	  10 Input    8 Bit        Muxes := 2     
+	   2 Input    6 Bit        Muxes := 6     
+	   2 Input    5 Bit        Muxes := 36    
+	  10 Input    5 Bit        Muxes := 2     
+	   5 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 11    
+	   8 Input    4 Bit        Muxes := 1     
+	  17 Input    4 Bit        Muxes := 2     
+	   6 Input    4 Bit        Muxes := 3     
+	   4 Input    3 Bit        Muxes := 16    
+	   2 Input    3 Bit        Muxes := 12    
+	  12 Input    3 Bit        Muxes := 1     
+	   6 Input    3 Bit        Muxes := 1     
+	  14 Input    3 Bit        Muxes := 3     
+	  15 Input    3 Bit        Muxes := 3     
+	  16 Input    3 Bit        Muxes := 1     
+	   3 Input    3 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 63    
+	   3 Input    2 Bit        Muxes := 3     
+	   2 Input    1 Bit        Muxes := 520   
+	  12 Input    1 Bit        Muxes := 1     
+	   3 Input    1 Bit        Muxes := 2     
+	   5 Input    1 Bit        Muxes := 10    
+	   8 Input    1 Bit        Muxes := 126   
+	   4 Input    1 Bit        Muxes := 2     
+	   6 Input    1 Bit        Muxes := 35    
+	  10 Input    1 Bit        Muxes := 48    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------

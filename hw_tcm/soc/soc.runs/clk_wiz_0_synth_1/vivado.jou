@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Apr  2 23:47:19 2026
+# Process ID         : 4279
+# Current directory  : /home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/soc/soc.runs/clk_wiz_0_synth_1
+# Command line       : vivado -log clk_wiz_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source clk_wiz_0.tcl
+# Log file           : /home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/soc/soc.runs/clk_wiz_0_synth_1/clk_wiz_0.vds
+# Journal file       : /home/li-chih-hsuan/VWW_Project/proj/TFLM_on_Custom_CPU/hw/soc/soc.runs/clk_wiz_0_synth_1/vivado.jou
+# Running On         : lichihhsuan-VirtualBox
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12700H
+# CPU Frequency      : 2688.008 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 2
+# Host memory        : 8422 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 10570 MB
+# Available Virtual  : 7957 MB
+#-----------------------------------------------------------
+source clk_wiz_0.tcl -notrace

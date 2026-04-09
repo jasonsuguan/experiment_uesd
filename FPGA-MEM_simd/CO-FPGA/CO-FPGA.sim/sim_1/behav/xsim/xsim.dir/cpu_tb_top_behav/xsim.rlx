@@ -1,0 +1,12 @@
+
+{ 
+    crc :  2797489967949087170  , 
+    ccp_crc :  0  , 
+    cmdline : " --incr --debug typical --relax --mt 8 -cc_libs -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot cpu_tb_top_behav xil_defaultlib.cpu_tb_top xil_defaultlib.glbl -sv_lib dpi_uart" , 
+    buildDate : "Nov 14 2025" , 
+    buildTime : "12:36:23" , 
+    linkCmd : "/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/../../tps/lnx64/gcc-9.3.0/bin/g++ -Wa,-W  -O -fPIC  -m64  -Wl,--no-as-needed  -Wl,--unresolved-symbols=ignore-all  -o \"xsim.dir/cpu_tb_top_behav/xsimk\"   \"xsim.dir/cpu_tb_top_behav/obj/xsim_0.lnx64.o\" \"xsim.dir/cpu_tb_top_behav/obj/xsim_1.lnx64.o\" \"xsim.dir/cpu_tb_top_behav/obj/xsim_2.lnx64.o\" \"xsim.dir/cpu_tb_top_behav/obj/xsim_3.lnx64.o\" \"xsim.dir/cpu_tb_top_behav/obj/xsim_4.lnx64.o\" -L\"/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o\" -lxv_simulator_kernel  \"./dpi_uart.so\"   -L/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/../../tps/lnx64/gcc-9.3.0/bin/../lib64 -Wl,--disable-new-dtags -Wl,-rpath=/home/li-chih-hsuan/AMD/2025.2/Vivado/lib/lnx64.o/../../tps/lnx64/gcc-9.3.0/bin/../lib64 -lxv_simbridge_kernel" , 
+    aggregate_nets : 
+    [ 
+    ] 
+} 
